@@ -71,7 +71,7 @@ function App() {
         <section className="hero">
           <h1>Welcome to MILTIC!</h1>
           <p className="hero-subtitle">
-            Create and manage your very own OpenClaw BOT using MILTIC Service for deployment. Easiest way to do it.
+            WE ARE THE MILT CULT
           </p>
         </section>
         <div className="illustration">
